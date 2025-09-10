@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>中国移动 · 5G畅享套餐</title>
+  <meta name="description" content="中国移动 5G畅享套餐：129元/月 · 100GB 流量 · 500 分钟语音 · 云盘 100GB。在线了解资费、权益与办理流程。" />
+  <style>
+    :root{
+      --bg: #0b1020;
+      --card:#10172a;
+      --text:#e6f0ff;
+      --muted:#9fb4d9;
+      --brand:#2ea8ff;
+      --brand-2:#6cf;
+      --ok:#22c55e;
+      --warn:#f59e0b;
+      --radius:18px;
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+      --max: 1100px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;background: radial-gradient(1200px 600px at 20% -10%, #123 0%, transparent 60%), radial-gradient(1200px 800px at 120% 10%, #0a2342 0%, transparent 50%), linear-gradient(180deg,#0a0f1f,#05070f);color:var(--text);font:16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', Helvetica, Arial, sans-serif}
+    a{color:var(--brand);text-decoration:none}
+    .wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+    header{position:sticky;top:0;backdrop-filter:saturate(140%) blur(10px);background:rgba(10,15,31,.65);border-bottom:1px solid rgba(255,255,255,.08);z-index:20}
+    .nav{display:flex;align-items:center;justify-content:space-between;height:60px}
+    .brand{display:flex;gap:10px;align-items:center;font-weight:700}
+    .brand-badge{width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,var(--brand),var(--brand-2));box-shadow:0 4px 12px rgba(46,168,255,.5)}
+    .nav a{color:var(--text);opacity:.9;margin-left:18px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:14px;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#001124;font-weight:700;box-shadow:0 10px 24px rgba(46,168,255,.35);border:0}
+    .btn.secondary{background:#0f172a;color:var(--text);border:1px solid rgba(255,255,255,.12);box-shadow:none}
+
+    .hero{padding:84px 0 40px}
+    .hero h1{font-size:42px;line-height:1.15;margin:0 0 14px}
+    .hero p{color:var(--muted);margin:0 0 22px}
+    .hero .pill{display:inline-flex;gap:10px;align-items:center;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.10);padding:8px 12px;border-radius:999px;color:#cfe6ff;margin-bottom:16px}
+
+    .keygrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:28px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.10);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
+    .icon{width:28px;height:28px;border-radius:10px;background:linear-gradient(135deg,#49f,#27b4ff);display:inline-flex;align-items:center;justify-content:center;margin-bottom:12px}
+    .icon svg{width:16px;height:16px;fill:#001124}
+    .card h3{margin:6px 0 6px;font-size:16px}
+    .card p{margin:0;color:var(--muted)}
+
+    .section{padding:60px 0}
+    .section h2{font-size:28px;margin:0 0 14px}
+    .section p.lead{color:var(--muted);margin:0 0 26px}
+
+    .pricing{display:grid;grid-template-columns:1.1fr .9fr;gap:20px}
+    .price-card{padding:22px;border-radius:var(--radius);background:linear-gradient(180deg, rgba(73,153,255,.18), rgba(0,0,0,.05));border:1px solid rgba(86,167,255,.35)}
+    .price{font-size:44px;font-weight:800;letter-spacing: .5px}
+    .sub{color:var(--muted)}
+
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .step{padding:18px;border-radius:var(--radius);border:1px dashed rgba(255,255,255,.18)}
+
+    details{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:12px 16px}
+    details+details{margin-top:10px}
+    summary{cursor:pointer;font-weight:600}
+
+    footer{padding:30px 0;color:#b6c7e6}
+    .foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;border-top:1px solid rgba(255,255,255,.1);padding-top:18px}
+
+    /* responsive */
+    @media (max-width: 980px){
+      .keygrid{grid-template-columns:repeat(2,1fr)}
+      .pricing{grid-template-columns:1fr}
+      .steps{grid-template-columns:1fr}
+      .hero h1{font-size:34px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand"><span class="brand-badge"></span> 中国移动 · 5G畅享套餐</div>
+      <nav>
+        <a href="#features">权益</a>
+        <a href="#pricing">资费</a>
+        <a href="#guide">办理</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="pill">🚀 5G优先 · 高速稳定 · 智慧生活</div>
+        <h1>129元/月 · 100GB 流量 · 500 分钟语音 · 云盘 100GB</h1>
+        <p>为重度上网与商务沟通打造的一体化套餐，覆盖城市与出行场景，提供持续的高速网络体验与刚需增值服务。</p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <a class="btn" href="#pricing">立即了解资费</a>
+          <a class="btn secondary" href="#guide">查看办理指南</a>
+        </div>
+
+        <div id="features" class="keygrid">
+          <div class="card">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 12h16v8H4zM6 4h12v6H6z"/></svg>
+            </span>
+            <h3>超大流量</h3>
+            <p>每月 100GB 国内流量，满足高清视频、云会议与在线娱乐。</p>
+          </div>
+          <div class="card">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M6 8h12v2H6zm0 4h12v2H6zm0 4h12v2H6z"/></svg>
+            </span>
+            <h3>语音权益</h3>
+            <p>500 分钟国内语音，重要通话不担心。</p>
+          </div>
+          <div class="card">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 2l7 4v6c0 5-3.5 9-7 10-3.5-1-7-5-7-10V6l7-4z"/></svg>
+            </span>
+            <h3>云盘空间</h3>
+            <p>中国移动云盘 100GB，文件照片安心备份。</p>
+          </div>
+          <div class="card">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1018 0 9 9 0 10-18 0zm9-5v10m5-5H7"/></svg>
+            </span>
+            <h3>透明资费</h3>
+            <p>月费 129 元，权益清晰，支持电子账单与用量提醒。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section">
+      <div class="wrap pricing">
+        <div class="price-card">
+          <h2>套餐资费</h2>
+          <div class="price">¥129<span class="sub"> / 月</span></div>
+          <ul>
+            <li>100GB 国内流量</li>
+            <li>500 分钟国内语音</li>
+            <li>短信 100 条</li>
+            <li>来电显示免费</li>
+            <li>5G 网络优先体验</li>
+            <li>云盘 100GB</li>
+          </ul>
+          <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:10px">
+            <a class="btn" href="#guide">现在办理</a>
+            <a class="btn secondary" href="#faq">查看常见问题</a>
+          </div>
+        </div>
+        <div class="card">
+          <h2>适用人群与优势</h2>
+          <p class="lead">适合重度上网、移动办公、视频会议与云端备份需求人群。为城市通勤与差旅场景优化网络体验，兼顾资费透明与服务可靠。</p>
+          <ul>
+            <li>高并发网络下稳定速率与时延控制</li>
+            <li>账单透明、阈值提醒、异常用量告警</li>
+            <li>可与家庭宽带、云盘增值包灵活组合</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="guide" class="section">
+      <div class="wrap">
+        <h2>办理与使用指南</h2>
+        <p class="lead">支持营业厅、手机营业厅 App 与 10086 电话三种渠道办理；退订当月申请次月生效。</p>
+        <div class="steps">
+          <div class="step">
+            <strong>开通方式</strong>
+            <ol>
+              <li>中国移动营业厅：持身份证办理</li>
+              <li>手机营业厅 App → 套餐 → 5G畅享套餐 → 订购</li>
+              <li>拨打 10086 转人工订购</li>
+            </ol>
+          </div>
+          <div class="step">
+            <strong>查询方式</strong>
+            <ul>
+              <li>App → 我的 → 我的套餐</li>
+              <li>拨打 10086 → 语音菜单 → 套餐查询</li>
+            </ul>
+          </div>
+          <div class="step">
+            <strong>退订提示</strong>
+            <ul>
+              <li>App → 我的 → 套餐退订 → 选择 5G畅享套餐</li>
+              <li>或前往营业厅、拨打 10086 申请</li>
+              <li>当月退订，次月生效</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <strong>退款/投诉联系（友好口吻）</strong>
+          <p>亲爱的，真的很抱歉让你遇到不便🙏。如果需要退款或帮助，请发送订单信息到 <a href="mailto:refund@xxx.com">refund@xxx.com</a> 或拨打 <a href="tel:4001234567">400-123-4567</a>，我们会尽快核实处理，不会让你久等的。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="wrap">
+        <h2>常见问题 FAQ</h2>
+        <details>
+          <summary>超出套餐后的计费如何计算？</summary>
+          <p>以运营商公布的标准执行，具体以账单与 App 公示为准。系统会推送用量提醒，建议开启阈值告警。</p>
+        </details>
+        <details>
+          <summary>是否支持异地办理与携号转网？</summary>
+          <p>支持异地线上办理。携号转网需按监管规则完成资格校验与短信确认。</p>
+        </details>
+        <details>
+          <summary>云盘 100GB 如何领取？</summary>
+          <p>开通套餐后 24 小时内自动到账，可在“中国移动云盘 App-我的-容量”查看。</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <div>© 2025 5G畅享套餐 · 示例页面</div>
+      <div>联系：<a href="mailto:service@xxx.com">service@xxx.com</a> · <a href="tel:10086">10086</a></div>
+    </div>
+  </footer>
+
+  <!-- Dify embed -->
+  <script>
+   window.difyChatbotConfig = {
+    token: 'y1lTowpcTHhzdVXM',
+    inputs: {
+      // 可在此定义 Start 节点 inputs 变量，如 name: "NAME"
+    },
+    systemVariables: {
+      // user_id: '可在此定义用户ID',
+      // conversation_id: '会话ID(需有效UUID)',
+    },
+    userVariables: {
+      // avatar_url: '可在此定义头像地址',
+      // name: '可在此定义用户名',
+    },
+   }
+  </script>
+  <script src="https://udify.app/embed.min.js" id="y1lTowpcTHhzdVXM" defer></script>
+  <style>
+    #dify-chatbot-bubble-button { background-color: #1C64F2 !important; }
+    #dify-chatbot-bubble-window { width: 24rem !important; height: 40rem !important; }
+  </style>
+
+  <script>
+    // 平滑滚动（增强体验）
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        const id=a.getAttribute('href');
+        if(id.length>1){ e.preventDefault(); document.querySelector(id).scrollIntoView({behavior:'smooth'}); }
+      })
+    })
+  </script>
+</body>
+</html>
